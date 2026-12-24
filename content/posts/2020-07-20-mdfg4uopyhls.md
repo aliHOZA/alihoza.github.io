@@ -3,7 +3,7 @@ title: "شرط عجیب ایران برای صلح با عراق"
 date: "2020-07-20T19:59:54+03:30"
 summary: "شرط عجیب ایران برای صلح پس از آزادی خرمشهر؛ جنگ با اسرائیل شرط صلح جعفر شیرعلی نیا * - ایرانی‌ها خرمشهر را آزاد کرده بودند و خودشان را در اوج قدرت می‌دیدند. وقتی اسرائیل به جنوب لبنان حمله کرد، نیروی نظامی به سوریه فرستادند تا با صهیونیست‌ه"
 virgool_id: "mdfg4uopyhls"
-original_url: "https://virgool.io/@mrali/%D8%B4%D8%B1%D8%B7-%D8%B9%D8%AC%DB%8C%D8%A8-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B5%D9%84%D8%AD-%D8%A8%D8%A7-%D8%B9%D8%B1%D8%A7%D9%82-mdfg4uopyhls"
+original_url: "https://virgool.ir/@mrali/%D8%B4%D8%B1%D8%B7-%D8%B9%D8%AC%DB%8C%D8%A8-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B5%D9%84%D8%AD-%D8%A8%D8%A7-%D8%B9%D8%B1%D8%A7%D9%82-mdfg4uopyhls"
 draft: false
 categories: ["سیاست و روابط بین‌الملل"]
 tags: ["جنگ و صلح"]

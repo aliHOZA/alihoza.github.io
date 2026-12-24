@@ -3,7 +3,7 @@ title: "راه‌های تقویت فرهنگ گفتگو و مدارا (+ فای
 date: "2026-08-19T09:17:21+03:30"
 summary: "محسن کدیور: تقویت فرهنگ گفتگو و مدارا محسن کدیور | از سوی مرکز فرهنگی سعادت که رسانه‌ای به نام جواهر در کابل افغانستان دارند از من دعوت کردند که دربرنامه‌های پادکست رشد صحبت کنم. پذیرفتم. اهالی افغانستان همسایه، همزبان و همدین ما هستند. حوا"
 virgool_id: "dftwyxbtorgy"
-original_url: "https://virgool.io/@mrali/%D8%B1%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D9%81%D8%B1%D9%87%D9%86%DA%AF-%DA%AF%D9%81%D8%AA%DA%AF%D9%88-%D9%88-%D9%85%D8%AF%D8%A7%D8%B1%D8%A7-dftwyxbtorgy"
+original_url: "https://virgool.ir/@mrali/%D8%B1%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D9%81%D8%B1%D9%87%D9%86%DA%AF-%DA%AF%D9%81%D8%AA%DA%AF%D9%88-%D9%88-%D9%85%D8%AF%D8%A7%D8%B1%D8%A7-dftwyxbtorgy"
 draft: false
 categories: ["جامعه، فرهنگ و اندیشه"]
 tags: ["جامعه و فرهنگ", "رسانه و مطبوعات"]

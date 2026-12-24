@@ -3,7 +3,7 @@ title: "۲ دهم درجه!"
 date: "2022-12-26T17:40:42+03:30"
 summary: "نکاتی در باب قطع گاز شرکت گاز استان یزد قطع گاز شرکت گاز استان یزد به‌دلیل ۰/۲ درجه تخطی از دمای رفاه! قطع گاز شرکت گاز استان یزد به‌دلیل رعایت نکردن دمای رفاه ۱۸ درجه شانا پایگاه خبری اداره‌کل روابط عمومی وزارت نفت با غرور و افتخار نوشته :"
 virgool_id: "virau6yuhbbt"
-original_url: "https://virgool.io/@mrali/%DB%B2-%D8%AF%D9%87%D9%85-%D8%AF%D8%B1%D8%AC%D9%87!-virau6yuhbbt"
+original_url: "https://virgool.ir/@mrali/%DB%B2-%D8%AF%D9%87%D9%85-%D8%AF%D8%B1%D8%AC%D9%87!-virau6yuhbbt"
 draft: false
 categories: ["اقتصاد، نفت و انرژی"]
 tags: ["نفت و انرژی", "یزد"]

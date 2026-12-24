@@ -3,7 +3,7 @@ title: "مرد شیک‌پوش، زن میزبان، ماشین لباسشویی
 date: "2021-08-21T16:16:04+03:30"
 summary: "امید حنیف | اولین بار که رفتم خونه‌ش مثل یه جنتلمن بودم. خوش‌پوش، مبادی آداب و جذاب‌. اما خب همه که عقل‌شون فقط به چشم‌شون نیست، باید یک جنمی هم از خودت نشون بدی. این شد که وقتی وسط حرفامون گفت: «نمیدونم این لباسشویی کوفتی چش شده داره آب می"
 virgool_id: "exgpqs0siswk"
-original_url: "https://virgool.io/@mrali/%D9%85%D8%B1%D8%AF-%D8%B4%DB%8C%DA%A9-%D9%BE%D9%88%D8%B4-%D8%B2%D9%86-%D9%85%DB%8C%D8%B2%D8%A8%D8%A7%D9%86-%D9%85%D8%A7%D8%B4%DB%8C%D9%86-%D9%84%D8%A8%D8%A7%D8%B3%D8%B4%D9%88%DB%8C%DB%8C-%D9%88-exgpqs0siswk"
+original_url: "https://virgool.ir/@mrali/%D9%85%D8%B1%D8%AF-%D8%B4%DB%8C%DA%A9-%D9%BE%D9%88%D8%B4-%D8%B2%D9%86-%D9%85%DB%8C%D8%B2%D8%A8%D8%A7%D9%86-%D9%85%D8%A7%D8%B4%DB%8C%D9%86-%D9%84%D8%A8%D8%A7%D8%B3%D8%B4%D9%88%DB%8C%DB%8C-%D9%88-exgpqs0siswk"
 draft: false
 categories: ["جامعه، فرهنگ و اندیشه"]
 tags: ["جامعه و فرهنگ"]

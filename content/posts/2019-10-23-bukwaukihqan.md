@@ -3,7 +3,7 @@ title: "نقش پول"
 date: "2019-10-23T22:35:39+03:30"
 summary: "طراحی اسکناس برای هر دولت مسئله‌ای حساس و پرحاشیه‌ است. قدیم‌ترها که فقط سکه بود، معمولا بر یک روی سکه تصویر حاکم روزگار را به اشکال مختلف ایستاده یا نشسته یا کمان در دست و شمشیر حمایل‌کرده نقش می‌کردند و بر روی دیگر نام و نسب او را. در دور"
 virgool_id: "bukwaukihqan"
-original_url: "https://virgool.io/@mrali/%D9%86%D9%82%D8%B4-%D9%BE%D9%88%D9%84-bukwaukihqan"
+original_url: "https://virgool.ir/@mrali/%D9%86%D9%82%D8%B4-%D9%BE%D9%88%D9%84-bukwaukihqan"
 draft: false
 categories: ["سیاست و روابط بین‌الملل"]
 tags: ["پهلوی"]

@@ -3,7 +3,7 @@ title: "نیسان در برابر نیسان"
 date: "2020-10-22T13:08:14+03:30"
 summary: "آقای Uzi Nissan نقش اول داستان واقعی زیر، اخیرا بر اثر عوارض ناشی از ابتلا به بیماری کرونا جان خود را از دست داد. علی حسین‌زاده | همین الان به وبسایت شرکت خودروسازی نیسان مراجعه کنید. لطفا از گوگل استفاده نکنید، فقط آدرسی که حدس می‌زنید را "
 virgool_id: "ufkuwneteaqz"
-original_url: "https://virgool.io/@mrali/%D9%86%DB%8C%D8%B3%D8%A7%D9%86-%D8%AF%D8%B1-%D8%A8%D8%B1%D8%A7%D8%A8%D8%B1-%D9%86%DB%8C%D8%B3%D8%A7%D9%86-ufkuwneteaqz"
+original_url: "https://virgool.ir/@mrali/%D9%86%DB%8C%D8%B3%D8%A7%D9%86-%D8%AF%D8%B1-%D8%A8%D8%B1%D8%A7%D8%A8%D8%B1-%D9%86%DB%8C%D8%B3%D8%A7%D9%86-ufkuwneteaqz"
 draft: false
 categories: ["جامعه، فرهنگ و اندیشه"]
 tags: ["جامعه و فرهنگ", "فناوری و اینترنت"]

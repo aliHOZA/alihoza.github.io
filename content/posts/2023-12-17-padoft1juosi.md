@@ -3,7 +3,7 @@ title: "سخنگویی عقل"
 date: "2023-12-17T11:49:46+03:30"
 summary: "موسی غنی‌نژاد درباره موسی غنی‌نژاد و اهمیت مناظره‌هایش محمدجواد روح | از سعدی علیه‌الرحمه نقل است که: «دانا چو طبله عطار است خاموش و هنرنمای و نادان خود طبل غازی بلندآواز و میان تهی». و این گفتار، در دورانی که اهل عقل از دایره سیاستگذاران و"
 virgool_id: "padoft1juosi"
-original_url: "https://virgool.io/@mrali/%D8%B3%D8%AE%D9%86%DA%AF%D9%88%DB%8C%DB%8C-%D8%B9%D9%82%D9%84-padoft1juosi"
+original_url: "https://virgool.ir/@mrali/%D8%B3%D8%AE%D9%86%DA%AF%D9%88%DB%8C%DB%8C-%D8%B9%D9%82%D9%84-padoft1juosi"
 draft: false
 categories: ["سیاست و روابط بین‌الملل"]
 tags: ["انتخابات"]

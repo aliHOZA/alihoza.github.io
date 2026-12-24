@@ -3,7 +3,7 @@ title: "از دیدن این مستند دلم گرفت"
 date: "2023-08-18T19:27:45+03:30"
 summary: "مستند هویدا امروز فرصتی دست داد تا مستند هویدا را ببینم. داستان زندگی مردی که بیش از هر فردی در تاریخ مشروطیت ایران بر مسند نخست وزیری تکیه زد. مستند هویدا این مستند در پنج قسمت ۹۰ دقیقه‌ای داستان زندگی یکی از مهمترین نخست‌وزیران تاریخ ایرا"
 virgool_id: "njlzc7inhuyw"
-original_url: "https://virgool.io/@mrali/%D8%A7%D8%B2-%D8%AF%DB%8C%D8%AF%D9%86-%D8%A7%DB%8C%D9%86-%D9%85%D8%B3%D8%AA%D9%86%D8%AF-%D8%AF%D9%84%D9%85-%DA%AF%D8%B1%D9%81%D8%AA-njlzc7inhuyw"
+original_url: "https://virgool.ir/@mrali/%D8%A7%D8%B2-%D8%AF%DB%8C%D8%AF%D9%86-%D8%A7%DB%8C%D9%86-%D9%85%D8%B3%D8%AA%D9%86%D8%AF-%D8%AF%D9%84%D9%85-%DA%AF%D8%B1%D9%81%D8%AA-njlzc7inhuyw"
 draft: false
 categories: ["تاریخ ایران و جهان"]
 tags: ["تاریخ ایران"]

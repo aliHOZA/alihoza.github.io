@@ -3,7 +3,7 @@ title: "دغدغه‌های کنکوری"
 date: "2018-08-15T00:15:48+03:30"
 summary: "فرنودیان | یکی از آن قدیمی‌ها و صمیمی‌ها پیغام داد که‌ خواهرزاده‌ام فردا انتخاب رشته دارد و دوست دارد که با تو‌ گپی‌ بزند و اگر دم دستی، صحبتی کنید و راهنماییش کن. بعد از یک چند باری که من‌ پیغام را نگرفتم و او نگرفت و‌ بالا و‌ پایین، بالاخ"
 virgool_id: "jntnmywjjhkp"
-original_url: "https://virgool.io/@mrali/%D8%AF%D8%BA%D8%AF%D8%BA%D9%87%D9%87%D8%A7%DB%8C-%DA%A9%D9%86%DA%A9%D9%88%D8%B1%DB%8C-jntnmywjjhkp"
+original_url: "https://virgool.ir/@mrali/%D8%AF%D8%BA%D8%AF%D8%BA%D9%87%D9%87%D8%A7%DB%8C-%DA%A9%D9%86%DA%A9%D9%88%D8%B1%DB%8C-jntnmywjjhkp"
 draft: false
 categories: ["جامعه، فرهنگ و اندیشه"]
 tags: ["جامعه و فرهنگ"]

@@ -3,7 +3,7 @@ title: "میشه دید ولی نمیشه صداشو در آورد!"
 date: "2019-08-05T19:54:58+03:30"
 summary: "سال‌ها پیش مجله گل آقا، این عکس رو گذاشت و نوشت: گل آقا مشکلات این مملکت مثل تصویر بالا میمونن...! میشه دید ولی نمیشه صداشو در آورد!"
 virgool_id: "hdbvmcih3ril"
-original_url: "https://virgool.io/@mrali/%D9%85%DB%8C%D8%B4%D9%87-%D8%AF%DB%8C%D8%AF-%D9%88%D9%84%DB%8C-%D9%86%D9%85%DB%8C%D8%B4%D9%87-%D8%B5%D8%AF%D8%A7%D8%B4%D9%88-%D8%AF%D8%B1-%D8%A2%D9%88%D8%B1%D8%AF-hdbvmcih3ril"
+original_url: "https://virgool.ir/@mrali/%D9%85%DB%8C%D8%B4%D9%87-%D8%AF%DB%8C%D8%AF-%D9%88%D9%84%DB%8C-%D9%86%D9%85%DB%8C%D8%B4%D9%87-%D8%B5%D8%AF%D8%A7%D8%B4%D9%88-%D8%AF%D8%B1-%D8%A2%D9%88%D8%B1%D8%AF-hdbvmcih3ril"
 draft: false
 categories: ["جامعه، فرهنگ و اندیشه"]
 tags: ["جامعه و فرهنگ"]

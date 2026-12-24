@@ -3,7 +3,7 @@ title: "اصلاح یک اشتباه تاریخی درباره بیت معروف
 date: "2020-07-06T17:00:46+03:30"
 summary: "والی‌زاده - هنوز صدای معلم کلاس چهارم ابتدایی در مدرسه شهید علی گودرزی خرم آباد در گوشم طنین دارد وقتی این بیت زیبا را می‌خواند که: دریغ است ایران که ویران شود | کنام پلنگان و شیران شود خانم معلم این بیت را همانجور معنی می‌کرد که هنوز هم مع"
 virgool_id: "qfignsimqgrb"
-original_url: "https://virgool.io/@mrali/%D8%A7%D8%B5%D9%84%D8%A7%D8%AD-%DB%8C%DA%A9-%D8%A7%D8%B4%D8%AA%D8%A8%D8%A7%D9%87-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%A8%DB%8C%D8%AA-%D9%85%D8%B9%D8%B1%D9%88%D9%81-%D9%81%D8%B1%D8%AF%D9%88%D8%B3%DB%8C-qfignsimqgrb"
+original_url: "https://virgool.ir/@mrali/%D8%A7%D8%B5%D9%84%D8%A7%D8%AD-%DB%8C%DA%A9-%D8%A7%D8%B4%D8%AA%D8%A8%D8%A7%D9%87-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%A8%DB%8C%D8%AA-%D9%85%D8%B9%D8%B1%D9%88%D9%81-%D9%81%D8%B1%D8%AF%D9%88%D8%B3%DB%8C-qfignsimqgrb"
 draft: false
 categories: ["تاریخ ایران و جهان", "جامعه، فرهنگ و اندیشه"]
 tags: ["جامعه و فرهنگ", "تاریخ ایران", "صنعت و تولید"]

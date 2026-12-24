@@ -3,7 +3,7 @@ title: "تورم تنها یک مساله اقتصادی نیست؛ هشداری
 date: "2022-06-22T22:42:00+03:30"
 summary: "اقتصادانان عموما تمایل دارند که تورم را به عنوان یک مساله صرفا اقتصادی تحلیل کنند؛مساله‌ای که صد البته موضوعی صرفا اقتصادی نیست و به تدریج در ایران جنبه های اجتماعی، سیاسی و امنیتی آن پر رنگ‌تر می‌شود. ابراهیم در آتش - ۲۴ مهر ۱۴۰۰ آسیبی که "
 virgool_id: "se9lkfxlmrfu"
-original_url: "https://virgool.io/@mrali/%D8%A7%DB%8C%D9%86-%DB%8C%DA%A9-%D9%85%D8%B3%D8%A7%D9%84%D9%87-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C-%D9%86%DB%8C%D8%B3%D8%AA-%D9%87%D8%B4%D8%AF%D8%A7%D8%B1%DB%8C-%D8%A7%D9%85%D9%86%DB%8C%D8%AA%DB%8C-%D8%A7%D8%B3%D8%AA-se9lkfxlmrfu"
+original_url: "https://virgool.ir/@mrali/%D8%A7%DB%8C%D9%86-%DB%8C%DA%A9-%D9%85%D8%B3%D8%A7%D9%84%D9%87-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C-%D9%86%DB%8C%D8%B3%D8%AA-%D9%87%D8%B4%D8%AF%D8%A7%D8%B1%DB%8C-%D8%A7%D9%85%D9%86%DB%8C%D8%AA%DB%8C-%D8%A7%D8%B3%D8%AA-se9lkfxlmrfu"
 draft: false
 categories: ["اقتصاد، نفت و انرژی"]
 tags: ["تورم", "نفت و انرژی", "مردم", "جامعه و فرهنگ", "انتخابات"]

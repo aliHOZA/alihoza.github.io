@@ -3,7 +3,7 @@ title: "ژاک شیراک"
 date: "2019-09-30T22:58:38+03:30"
 summary: "مهرداد فرهمند - ژاک شیراک از دیگر رهبران فرانسه بهتر با ایران تا کرد. وقتی رئیس جمهور شد رابطه فرانسه با ایران رو به بهبود رفت. بر خلاف رئیس جمهور پیشین، میتران، میانه خوبی با مجاهدین خلق نداشت. در زمان او فعالیت مجاهدین خلق محدود شد، پلیس "
 virgool_id: "fpcdlcyempwc"
-original_url: "https://virgool.io/@mrali/%DA%98%D8%A7%DA%A9-%D8%B4%DB%8C%D8%B1%D8%A7%DA%A9-fpcdlcyempwc"
+original_url: "https://virgool.ir/@mrali/%DA%98%D8%A7%DA%A9-%D8%B4%DB%8C%D8%B1%D8%A7%DA%A9-fpcdlcyempwc"
 draft: false
 categories: ["جامعه، فرهنگ و اندیشه"]
 tags: ["جامعه و فرهنگ"]

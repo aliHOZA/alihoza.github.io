@@ -3,7 +3,7 @@ title: "حکومت و نیاز مردم"
 date: "2018-08-07T23:23:43+03:30"
 summary: "شین: اتحاد جماهیر شوروی کمونیستی، قدرت نظامی فوق‌العاده زیادی داشت؛ رسما «ابرقدرت» صدایش می‌کردند؛ قدرتی که البته به کار ماندن‌اش نیامد؛ چون خود به کار نیاز مردمان‌اش نیامده بود. امام خمینی هم که برای آخرین رهبر شوروی نامه نوشت، نوشته بود: "
 virgool_id: "amkkxpexawlv"
-original_url: "https://virgool.io/@mrali/%D8%AD%DA%A9%D9%88%D9%85%D8%AA-%D9%88-%D9%86%DB%8C%D8%A7%D8%B2-%D9%85%D8%B1%D8%AF%D9%85-amkkxpexawlv"
+original_url: "https://virgool.ir/@mrali/%D8%AD%DA%A9%D9%88%D9%85%D8%AA-%D9%88-%D9%86%DB%8C%D8%A7%D8%B2-%D9%85%D8%B1%D8%AF%D9%85-amkkxpexawlv"
 draft: false
 categories: ["سیاست و روابط بین‌الملل"]
 tags: ["مردم"]

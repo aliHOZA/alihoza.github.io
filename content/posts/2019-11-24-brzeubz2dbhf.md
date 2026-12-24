@@ -3,7 +3,7 @@ title: "هیئت مدیره‌ها: مقایسه شرکت ملی نفت ایرا
 date: "2019-11-24T13:26:23+03:30"
 summary: "چند وقت پیش نگاهی به چارت سازمانی و فهرست اعضای هیئت مدیره شرکت آرامکو عربستان انداختم و نکته جالبی نظرم را جلب کرد. Aramco VS NIOC علی حسین‌زاده | بدون پرگویی، نام و سابقه سه نفر از اعضای کنونی هیئت مدیره ۹ نفره شرکت آرامکو را ذکر می‌کنم *"
 virgool_id: "brzeubz2dbhf"
-original_url: "https://virgool.io/@mrali/%D9%87%DB%8C%D8%A6%D8%AA-%D9%85%D8%AF%DB%8C%D8%B1%D9%87%D9%87%D8%A7-brzeubz2dbhf"
+original_url: "https://virgool.ir/@mrali/%D9%87%DB%8C%D8%A6%D8%AA-%D9%85%D8%AF%DB%8C%D8%B1%D9%87%D9%87%D8%A7-brzeubz2dbhf"
 draft: false
 categories: ["اقتصاد، نفت و انرژی"]
 tags: ["نفت و انرژی"]

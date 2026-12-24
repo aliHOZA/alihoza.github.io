@@ -3,7 +3,7 @@ title: "استاد «خاک بر سر»"
 date: "2019-02-28T12:41:09+03:30"
 summary: "امیر هاشمی مقدم: به تازگی سخنرانی و نقد تند دکتر نعمت‌الله فاضلی (انسان‌شناس) به وضعیت دانشگاه‌ها و استادان ( اینجا )، با واکنش‌های گسترده‌ای در فضای دانشگاهی ایران روبرو شد. دکتر نعمت‌الله فاضلی (انسان‌شناس) او در این سخنرانی با اشاره به ب"
 virgool_id: "tt9rfwwjwnnf"
-original_url: "https://virgool.io/@mrali/%D8%A7%D8%B3%D8%AA%D8%A7%D8%AF-%D8%AE%D8%A7%DA%A9-%D8%A8%D8%B1-%D8%B3%D8%B1-tt9rfwwjwnnf"
+original_url: "https://virgool.ir/@mrali/%D8%A7%D8%B3%D8%AA%D8%A7%D8%AF-%D8%AE%D8%A7%DA%A9-%D8%A8%D8%B1-%D8%B3%D8%B1-tt9rfwwjwnnf"
 draft: false
 categories: ["جامعه، فرهنگ و اندیشه"]
 tags: ["جامعه و فرهنگ", "بازار کار", "مردم"]

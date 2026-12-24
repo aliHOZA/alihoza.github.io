@@ -3,7 +3,7 @@ title: "مگس آمریکایی و سیمرغ ایرانی!"
 date: "2025-05-15T16:01:06+03:30"
 summary: "«ای مگس عرصه سیمرغ نه جولانگه توست، عرض خود می‌بری و زحمت ما می‌داری!» کنایه سخنگوی دولت به ترامپ: ای مگس، عرصه سیمرغ نه جولانگه توست فاطمه مهاجرانی سخنگوی دولت در پاسخ به اظهارات ترامپ در عربستان عنوان کرد: چون اینجا سرزمین شعر و ادب است و"
 virgool_id: "ngdi8hpoylnp"
-original_url: "https://virgool.io/@mrali/%D9%85%DA%AF%D8%B3-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D9%88-%D8%B3%DB%8C%D9%85%D8%B1%D8%BA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C-ngdi8hpoylnp"
+original_url: "https://virgool.ir/@mrali/%D9%85%DA%AF%D8%B3-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D9%88-%D8%B3%DB%8C%D9%85%D8%B1%D8%BA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C-ngdi8hpoylnp"
 draft: false
 categories: ["سیاست و روابط بین‌الملل"]
 tags: ["سیاست ایران", "مردم"]

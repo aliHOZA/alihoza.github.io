@@ -3,7 +3,7 @@ title: "حکم پادشاه (۱۵+)!"
 date: "2019-08-28T22:40:44+03:30"
 summary: "در گذشته‌های دور پادشاهی بیگانه بر سرزمینی مسلط شد. او بدخواه و در عین حال زیرک بود. و وزیری داشت از خودش بسی بدخواه‌تر و زیرک‌تر. به او امر کرد که راهی بیاب تا بر روح و جان این مردمان مسلط شوم بدون آنکه بفهمند و اعتراضی بکنند. وزیر تفکری ک"
 virgool_id: "puonqvcxrtti"
-original_url: "https://virgool.io/@mrali/%D8%AD%DA%A9%D9%85-%D9%BE%D8%A7%D8%AF%D8%B4%D8%A7%D9%87-%DB%B1%DB%B5-puonqvcxrtti"
+original_url: "https://virgool.ir/@mrali/%D8%AD%DA%A9%D9%85-%D9%BE%D8%A7%D8%AF%D8%B4%D8%A7%D9%87-%DB%B1%DB%B5-puonqvcxrtti"
 draft: false
 categories: ["اقتصاد، نفت و انرژی"]
 tags: ["نفت و انرژی", "مردم", "شاه"]

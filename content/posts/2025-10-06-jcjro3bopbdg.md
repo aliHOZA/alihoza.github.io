@@ -3,7 +3,7 @@ title: "چرا در دل بحران‌ها جوک می‌سازیم؟"
 date: "2025-10-06T14:41:26+03:30"
 summary: "چرا در دل بحران‌ها جوک می‌سازیم؟ و چرا هگل این نوع شوخی را خطرناک می‌دانست؟ و چرا هگل این نوع شوخی را خطرناک می‌دانست؟ یک پدیده‌ی آشنا در روانشناسی جمعی ما مردم ایران اینست که معمولا در میانه‌ی بحران‌های بزرگی مانند جنگ، سرکوب شدید، یا بحرا"
 virgool_id: "jcjro3bopbdg"
-original_url: "https://virgool.io/@mrali/%DA%86%D8%B1%D8%A7-%D8%AF%D8%B1-%D8%AF%D9%84-%D8%A8%D8%AD%D8%B1%D8%A7%D9%86-%D9%87%D8%A7-%D8%AC%D9%88%DA%A9-%D9%85%DB%8C-%D8%B3%D8%A7%D8%B2%DB%8C%D9%85-jcjro3bopbdg"
+original_url: "https://virgool.ir/@mrali/%DA%86%D8%B1%D8%A7-%D8%AF%D8%B1-%D8%AF%D9%84-%D8%A8%D8%AD%D8%B1%D8%A7%D9%86-%D9%87%D8%A7-%D8%AC%D9%88%DA%A9-%D9%85%DB%8C-%D8%B3%D8%A7%D8%B2%DB%8C%D9%85-jcjro3bopbdg"
 draft: false
 categories: ["سیاست و روابط بین‌الملل"]
 tags: ["مردم", "جنگ و صلح"]

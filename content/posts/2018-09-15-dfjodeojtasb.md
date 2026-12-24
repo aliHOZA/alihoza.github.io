@@ -3,7 +3,7 @@ title: "روزی که فهمیدم زندگی‌ام به مویی بند است
 date: "2018-09-15T17:52:57+03:30"
 summary: "مت بنک - مدیرعامل سابق و از موسسان شرکت مایتی‌ AI محمد افخمی September 12, 2018: همه چیز از زمانی که در ماه می برای تعطیلات به هاوایی رفته بودم شروع شد. ابتدا فکر کردم کمرم به خاطر بلند کردن صندلی کنار استخر گرفته. وقتی به خانه برگشتم درد ش"
 virgool_id: "dfjodeojtasb"
-original_url: "https://virgool.io/@mrali/%D8%B1%D9%88%D8%B2%DB%8C-%DA%A9%D9%87-%D9%81%D9%87%D9%85%DB%8C%D8%AF%D9%85-%D8%B2%D9%86%D8%AF%DA%AF%DB%8C%D8%A7%D9%85-%D8%A8%D9%87-%DB%8C%DA%A9-%D9%86%D8%AE-%D8%A8%D8%B3%D8%AA%D9%87-%D8%A7%D8%B3%D8%AA-dfjodeojtasb"
+original_url: "https://virgool.ir/@mrali/%D8%B1%D9%88%D8%B2%DB%8C-%DA%A9%D9%87-%D9%81%D9%87%D9%85%DB%8C%D8%AF%D9%85-%D8%B2%D9%86%D8%AF%DA%AF%DB%8C%D8%A7%D9%85-%D8%A8%D9%87-%DB%8C%DA%A9-%D9%86%D8%AE-%D8%A8%D8%B3%D8%AA%D9%87-%D8%A7%D8%B3%D8%AA-dfjodeojtasb"
 draft: false
 categories: ["جامعه، فرهنگ و اندیشه"]
 tags: ["جامعه و فرهنگ", "فناوری و اینترنت"]

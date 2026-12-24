@@ -3,7 +3,7 @@ title: "اشتباهات بزرگی که امیرکبیر مرتکب شد (بخ�
 date: "2020-01-24T13:12:32+03:30"
 summary: "ادامه از « بخش نخست » امیرکبیر تحلیل سقوط در بررسی روند سقوط امیرکبیر در نظر نگاه داشتن نکات ساده بسیار اساسی است. شاید ساده‌ترین و بدیهی‌ترین پارامتر در چنین تحلیلی قدرت مطلقه وحشتناک و تصورناپذیری است که ساحت سیاست در میانه قرن نوزدهم برا"
 virgool_id: "jdjtjhwwffzs"
-original_url: "https://virgool.io/@mrali/%D8%A7%D8%B4%D8%AA%D8%A8%D8%A7%D9%87%D8%A7%D8%AA-%D8%A8%D8%B2%D8%B1%DA%AF%DB%8C-%DA%A9%D9%87-%D8%A7%D9%85%DB%8C%D8%B1%DA%A9%D8%A8%DB%8C%D8%B1-%D9%85%D8%B1%D8%AA%DA%A9%D8%A8-%D8%B4%D8%AF-%D8%A8%D8%AE%D8%B4-%D8%AF%D9%88%D9%85-jdjtjhwwffzs"
+original_url: "https://virgool.ir/@mrali/%D8%A7%D8%B4%D8%AA%D8%A8%D8%A7%D9%87%D8%A7%D8%AA-%D8%A8%D8%B2%D8%B1%DA%AF%DB%8C-%DA%A9%D9%87-%D8%A7%D9%85%DB%8C%D8%B1%DA%A9%D8%A8%DB%8C%D8%B1-%D9%85%D8%B1%D8%AA%DA%A9%D8%A8-%D8%B4%D8%AF-%D8%A8%D8%AE%D8%B4-%D8%AF%D9%88%D9%85-jdjtjhwwffzs"
 draft: false
 categories: ["سیاست و روابط بین‌الملل", "تاریخ ایران و جهان"]
 tags: ["تاریخ ایران", "شاه", "تاریخ معاصر"]

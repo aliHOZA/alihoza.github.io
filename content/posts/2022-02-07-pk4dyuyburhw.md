@@ -3,7 +3,7 @@ title: "یک الگوی عادلانه برای سربازی"
 date: "2022-02-07T22:34:30+03:30"
 summary: "سربازی دکتر مهدی نصرتی | اخیرا کمیسیون تلفیق مجلس نرخ‌هایی برای خرید سربازی ارائه داده اگرچه فعلا گویا از دستور کار خارج شده، اما چنین نرخ‌هایی خارج از عهده اکثریت مردم است. نرخ خرید سربازی با مدرک لیسانس ۴۰۰ میلیون تومان تعیین شده بود که ب"
 virgool_id: "pk4dyuyburhw"
-original_url: "https://virgool.io/@mrali/%E2%AD%90%EF%B8%8F-%D8%A7%D9%84%DA%AF%D9%88%DB%8C-%D8%B9%D8%A7%D8%AF%D9%84%D8%A7%D9%86%D9%87-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B3%D8%B1%D8%A8%D8%A7%D8%B2%DB%8C-pk4dyuyburhw"
+original_url: "https://virgool.ir/@mrali/%E2%AD%90%EF%B8%8F-%D8%A7%D9%84%DA%AF%D9%88%DB%8C-%D8%B9%D8%A7%D8%AF%D9%84%D8%A7%D9%86%D9%87-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B3%D8%B1%D8%A8%D8%A7%D8%B2%DB%8C-pk4dyuyburhw"
 draft: false
 categories: ["سیاست و روابط بین‌الملل"]
 tags: ["مردم", "فناوری و اینترنت", "بازار کار"]

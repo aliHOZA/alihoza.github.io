@@ -3,7 +3,7 @@ title: "رهبری سازمان با فروتنی"
 date: "2019-09-27T21:58:18+03:30"
 summary: "هر قدر با مدیران بیشتر گفتگو می‌کنم، بیشتر متوجه این باور غلط می‌شوم که مدیران فورتن، کارآمد نیستند. این باور شاید در گذشته که نظام‌های متکی به چماق و هویج در انگیزش و بهره‌وری حاکم بودند قابل باور بود، اما امروزه و در مواجهه با کارکنان دان"
 virgool_id: "cvq7nqgrnfem"
-original_url: "https://virgool.io/@mrali/%D8%B1%D9%87%D8%A8%D8%B1%DB%8C-%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86-%D8%A8%D8%A7-%D9%81%D8%B1%D9%88%D8%AA%D9%86%DB%8C-cvq7nqgrnfem"
+original_url: "https://virgool.ir/@mrali/%D8%B1%D9%87%D8%A8%D8%B1%DB%8C-%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86-%D8%A8%D8%A7-%D9%81%D8%B1%D9%88%D8%AA%D9%86%DB%8C-cvq7nqgrnfem"
 draft: false
 categories: ["جامعه، فرهنگ و اندیشه"]
 tags: ["جامعه و فرهنگ"]

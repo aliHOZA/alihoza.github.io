@@ -3,7 +3,7 @@ title: "آیا جایگاه آمریکا در جهان رو به افول است
 date: "2022-07-08T20:40:38+03:30"
 summary: "پاسخ دکتر پویا ناظران* به تحلیلگران و حاکمیتی که افول جایگاه آمریکا را انتظار می‌کشند. قدرت آمریکا رو به افول است بخش اعظم تحلیل‌گران منتسب به حاکمیت در کشور ما معتقدند که قدرت و هژمونی آمریکا در جهان رو به افول است. نظم جهانی جدیدی پیش روی"
 virgool_id: "arobggt7cqor"
-original_url: "https://virgool.io/@mrali/%D8%A2%DB%8C%D8%A7-%D8%AC%D8%A7%DB%8C%DA%AF%D8%A7%D9%87-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%AF%D8%B1-%D8%AC%D9%87%D8%A7%D9%86-%D8%B1%D9%88-%D8%A8%D9%87-%D8%A7%D9%81%D9%88%D9%84-%D8%A7%D8%B3%D8%AA-arobggt7cqor"
+original_url: "https://virgool.ir/@mrali/%D8%A2%DB%8C%D8%A7-%D8%AC%D8%A7%DB%8C%DA%AF%D8%A7%D9%87-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%AF%D8%B1-%D8%AC%D9%87%D8%A7%D9%86-%D8%B1%D9%88-%D8%A8%D9%87-%D8%A7%D9%81%D9%88%D9%84-%D8%A7%D8%B3%D8%AA-arobggt7cqor"
 draft: false
 categories: ["سیاست و روابط بین‌الملل"]
 tags: ["بودجه و یارانه", "روسیه"]

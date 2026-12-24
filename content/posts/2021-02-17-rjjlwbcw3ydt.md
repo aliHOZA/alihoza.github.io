@@ -3,7 +3,7 @@ title: "شلیک به سمت آخرین روزنه‌های فرار!"
 date: "2021-02-17T19:53:49+03:30"
 summary: "در جهان نظامی‌ها، اولین قربانی، خود نظامی‌ها هستند. آرمان امیری | داستان فیلم «راه‌های افتخار» (Path of Glory) در ظاهر یک داستان تمام جنگی است. همه چیز نظامی است. از ارشدترین فرماندهان و تصمیم گیرندگان و سیاست‌گذاران گرفته تا حتی دادگاه نظا"
 virgool_id: "rjjlwbcw3ydt"
-original_url: "https://virgool.io/@mrali/%D8%B4%D9%84%DB%8C%DA%A9-%D8%A8%D9%87-%D8%B3%D9%85%D8%AA-%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D8%B1%D9%88%D8%B2%D9%86%D9%87-%D9%87%D8%A7%DB%8C-%D9%81%D8%B1%D8%A7%D8%B1-rjjlwbcw3ydt"
+original_url: "https://virgool.ir/@mrali/%D8%B4%D9%84%DB%8C%DA%A9-%D8%A8%D9%87-%D8%B3%D9%85%D8%AA-%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D8%B1%D9%88%D8%B2%D9%86%D9%87-%D9%87%D8%A7%DB%8C-%D9%81%D8%B1%D8%A7%D8%B1-rjjlwbcw3ydt"
 draft: false
 categories: ["سیاست و روابط بین‌الملل"]
 tags: ["جامعه و فرهنگ", "رسانه و مطبوعات"]

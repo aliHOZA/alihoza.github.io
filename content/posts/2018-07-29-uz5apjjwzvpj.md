@@ -3,7 +3,7 @@ title: "فرمان ساختن ایران به جای زیارت رفتن"
 date: "2018-07-29T23:54:07+03:30"
 summary: "چهار ماه پس از پیروزی انقلاب، آیت الله خمینی به همه مومنان تأکید کرد به جای حج عمره و زیارت قبر ائمه، پول آن را صرف توسعه و آبادانی ایران سازند که ثواب آن بیشتر از ثواب زیارت است: ایام حج نزدیک است ان شاء اللّه خداوند به همه ملت و به همه کس"
 virgool_id: "uz5apjjwzvpj"
-original_url: "https://virgool.io/@mrali/%D9%81%D8%B1%D9%85%D8%A7%D9%86-%D8%B3%D8%A7%D8%AE%D8%AA%D9%86-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A8%D9%87-%D8%AC%D8%A7%DB%8C-%D8%B2%DB%8C%D8%A7%D8%B1%D8%AA-%D8%B1%D9%81%D8%AA%D9%86-uz5apjjwzvpj"
+original_url: "https://virgool.ir/@mrali/%D9%81%D8%B1%D9%85%D8%A7%D9%86-%D8%B3%D8%A7%D8%AE%D8%AA%D9%86-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A8%D9%87-%D8%AC%D8%A7%DB%8C-%D8%B2%DB%8C%D8%A7%D8%B1%D8%AA-%D8%B1%D9%81%D8%AA%D9%86-uz5apjjwzvpj"
 draft: false
 categories: ["جامعه، فرهنگ و اندیشه"]
 tags: ["جامعه و فرهنگ"]

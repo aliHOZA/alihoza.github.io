@@ -3,7 +3,7 @@ title: "من و ناتاشا"
 date: "2018-09-05T22:02:33+03:30"
 summary: "سه هفته پیش از دفتر مرکزی زنگ زدند و گفتند یک کارمند جدید برایمان می‌فرستند تا بار کار کمتر شود. اسمش ناتاشا است. ناتاشا از آن اسم هایی است که آدم دلش می‌خواهد خودش را در عسل گناه غرق کند. مثل اسم شیدا و شهلا و کامبیز. همه‌ همکارهایم مثل گر"
 virgool_id: "xdxpbcytb7tu"
-original_url: "https://virgool.io/@mrali/%D9%85%D9%86-%D9%88-%D9%86%D8%A7%D8%AA%D8%A7%D8%B4%D8%A7-xdxpbcytb7tu"
+original_url: "https://virgool.ir/@mrali/%D9%85%D9%86-%D9%88-%D9%86%D8%A7%D8%AA%D8%A7%D8%B4%D8%A7-xdxpbcytb7tu"
 draft: false
 categories: ["جامعه، فرهنگ و اندیشه"]
 tags: ["جامعه و فرهنگ"]

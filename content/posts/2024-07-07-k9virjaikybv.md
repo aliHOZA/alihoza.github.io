@@ -3,7 +3,7 @@ title: "پلیس داریم تا پلیس"
 date: "2024-07-07T11:11:50+03:30"
 summary: "هفده سال پیش چیزکی نوشتم و از پلیس سوئد تعریف کردم، در این نشانی .‏ و اکنون باز باید بنویسم: پلیس داریم تا پلیس شیوا فرهمند راد | روز اول ژانویه امسال در یخ‌بندانی شدید که به‌زحمت می‌شد در پیاده‌روها راه رفت، روی یخ و برف ‏کوبیده کف پیاده‌ر"
 virgool_id: "k9virjaikybv"
-original_url: "https://virgool.io/@mrali/%D9%BE%D9%84%DB%8C%D8%B3-%D8%AF%D8%A7%D8%B1%DB%8C%D9%85-%D8%AA%D8%A7-%D9%BE%D9%84%DB%8C%D8%B3-k9virjaikybv"
+original_url: "https://virgool.ir/@mrali/%D9%BE%D9%84%DB%8C%D8%B3-%D8%AF%D8%A7%D8%B1%DB%8C%D9%85-%D8%AA%D8%A7-%D9%BE%D9%84%DB%8C%D8%B3-k9virjaikybv"
 draft: false
 categories: ["جامعه، فرهنگ و اندیشه"]
 tags: ["جامعه و فرهنگ"]

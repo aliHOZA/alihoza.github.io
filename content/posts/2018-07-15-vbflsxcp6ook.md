@@ -3,7 +3,7 @@ title: "اعتماد و اعتبار"
 date: "2018-07-15T11:19:09+03:30"
 summary: "علی دادپی : این روزها وقتی پای صحبت دوستان که یا فعال اقتصادی هستند یا پژوهشگر و دانشگاهی به نظر می رسد همه یا طعمه شارلاتانها بوده اند یا قربانی کلاهبرداری شده اند. تقریبا دیگر دوستی برایم نمانده است که شاکی پرونده ای نباشد و متاسفانه دوست"
 virgool_id: "vbflsxcp6ook"
-original_url: "https://virgool.io/@mrali/%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF-%D9%88-%D8%A7%D8%B9%D8%AA%D8%A8%D8%A7%D8%B1-vbflsxcp6ook"
+original_url: "https://virgool.ir/@mrali/%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF-%D9%88-%D8%A7%D8%B9%D8%AA%D8%A8%D8%A7%D8%B1-vbflsxcp6ook"
 draft: false
 categories: ["اقتصاد، نفت و انرژی"]
 tags: ["نفت و انرژی", "اقتصاد ایران", "سرمایه‌گذاری"]

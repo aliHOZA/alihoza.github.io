@@ -3,7 +3,7 @@ title: "نگاهی ساختاری به رد یک اعتبارنامه"
 date: "2020-07-11T20:27:57+03:30"
 summary: "محمد فاضلی – عضو هیئت علمی دانشگاه شهید بهشتی اعتبارنامه یکی از نمایندگان مجلس شورای اسلامی رد شده است. نمایندگان موافق رد اعتبارنامه معتقدند نماینده مذکور تخلفات متعدد در ادوار نمایندگی مرتکب شده و بنابراین باید اعتبارنامه او رد شود. طرفدا"
 virgool_id: "ogcsiuswgnpz"
-original_url: "https://virgool.io/@mrali/%D9%86%DA%AF%D8%A7%D9%87%DB%8C-%D8%B3%D8%A7%D8%AE%D8%AA%D8%A7%D8%B1%DB%8C-%D8%A8%D9%87-%D8%B1%D8%AF-%DB%8C%DA%A9-%D8%A7%D8%B9%D8%AA%D8%A8%D8%A7%D8%B1%D9%86%D8%A7%D9%85%D9%87-ogcsiuswgnpz"
+original_url: "https://virgool.ir/@mrali/%D9%86%DA%AF%D8%A7%D9%87%DB%8C-%D8%B3%D8%A7%D8%AE%D8%AA%D8%A7%D8%B1%DB%8C-%D8%A8%D9%87-%D8%B1%D8%AF-%DB%8C%DA%A9-%D8%A7%D8%B9%D8%AA%D8%A8%D8%A7%D8%B1%D9%86%D8%A7%D9%85%D9%87-ogcsiuswgnpz"
 draft: false
 categories: ["سیاست و روابط بین‌الملل"]
 tags: ["سیاست ایران", "مردم"]
