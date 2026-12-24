@@ -1,9 +1,9 @@
 ---
 title: "یک ویرگولی معاون رئیس جمهوری شد"
 date: "2024-08-24T17:31:36+03:30"
-summary: "خبر دارید یکی از نویسندگان ویرگول معاون پزشکیان شد؟ شینا انصاری پیش از این، یعنی حدود یک سال پیش، در یادداشتی صفحه خانم شینا انصاری در ویرگول را معرفی کردم و نوشتم: https://virgool.io/@mrali/%D8%AE%D8%A7%D9%86%D9%85-%D8%B4%DB%8C%D9%86%D8%A7"
+summary: "خبر دارید یکی از نویسندگان ویرگول معاون پزشکیان شد؟ شینا انصاری پیش از این، یعنی حدود یک سال پیش، در یادداشتی صفحه خانم شینا انصاری در ویرگول را معرفی کردم و نوشتم: https://virgool.ir/@mrali/%D8%AE%D8%A7%D9%86%D9%85-%D8%B4%DB%8C%D9%86%D8%A7"
 virgool_id: "zwtizphehw9l"
-original_url: "https://virgool.io/@mrali/%DB%8C%DA%A9-%D9%88%DB%8C%D8%B1%DA%AF%D9%88%D9%84%DB%8C-%D9%85%D8%B9%D8%A7%D9%88%D9%86-%D8%B1%D8%A6%DB%8C%D8%B3-%D8%AC%D9%85%D9%87%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF-zwtizphehw9l"
+original_url: "https://virgool.ir/@mrali/%DB%8C%DA%A9-%D9%88%DB%8C%D8%B1%DA%AF%D9%88%D9%84%DB%8C-%D9%85%D8%B9%D8%A7%D9%88%D9%86-%D8%B1%D8%A6%DB%8C%D8%B3-%D8%AC%D9%85%D9%87%D9%88%D8%B1%DB%8C-%D8%B4%D8%AF-zwtizphehw9l"
 draft: false
 categories: ["جامعه، فرهنگ و اندیشه"]
 tags: ["جامعه و فرهنگ"]
