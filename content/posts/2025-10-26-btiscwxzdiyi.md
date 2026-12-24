@@ -3,7 +3,7 @@ title: "روسیه‌جون ناراحت شده!"
 date: "2025-10-26T15:37:55+03:30"
 summary: "عه.عه. روسیه جون دلش نازکه. نکنید، نگویید. نکنید این کارها را. نگویید این حرفها را. به گزارش جماران؛ «مجتبی زارعی» عضو کمیسیون امنیت ملی در واکنش به سخنان اخیر ظریف که پاسخ اتهامات لاوروف وزیر خارجه روسیه درباره موضوع اسنپ‌بک را داده و از ک"
 virgool_id: "btiscwxzdiyi"
-original_url: "https://virgool.io/@mrali/%D8%B1%D9%88%D8%B3%DB%8C%D9%87-%D8%AC%D9%88%D9%86-%D9%86%D8%A7%D8%B1%D8%A7%D8%AD%D8%AA-%D8%B4%D8%AF%D9%87-btiscwxzdiyi"
+original_url: "https://virgool.ir/@mrali/%D8%B1%D9%88%D8%B3%DB%8C%D9%87-%D8%AC%D9%88%D9%86-%D9%86%D8%A7%D8%B1%D8%A7%D8%AD%D8%AA-%D8%B4%D8%AF%D9%87-btiscwxzdiyi"
 draft: false
 categories: ["سیاست و روابط بین‌الملل"]
 tags: ["روسیه", "امنیت ملی"]

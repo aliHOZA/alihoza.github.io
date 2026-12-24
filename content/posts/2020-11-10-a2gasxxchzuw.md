@@ -3,7 +3,7 @@ title: "بیایید تاریخ ایران را بخوانیم"
 date: "2020-11-10T17:03:42+03:30"
 summary: "بسیاری از مردم به تقریب می‌دانند که سلجوقیان پس از غزنویان آمدند و خوارزمشاهیان پس از سلجوقیان اما من دانشجویانی دیده‌ام که نمی‌‌دانستند نهضت ملی نفت در زمان رضاشاه بود یا پسرش…! ایرانیان قطعه‌هایی از تاریخ را هزار بار شنیده‌اند و می‌دانند "
 virgool_id: "a2gasxxchzuw"
-original_url: "https://virgool.io/@mrali/%D8%A8%DB%8C%D8%A7%DB%8C%DB%8C%D8%AF-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%B1%D8%A7-%D8%A8%D8%AE%D9%88%D8%A7%D9%86%DB%8C%D9%85-a2gasxxchzuw"
+original_url: "https://virgool.ir/@mrali/%D8%A8%DB%8C%D8%A7%DB%8C%DB%8C%D8%AF-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%B1%D8%A7-%D8%A8%D8%AE%D9%88%D8%A7%D9%86%DB%8C%D9%85-a2gasxxchzuw"
 draft: false
 categories: ["تاریخ ایران و جهان"]
 tags: ["تاریخ ایران", "مردم", "شاه", "تاریخ معاصر", "نفت و انرژی"]

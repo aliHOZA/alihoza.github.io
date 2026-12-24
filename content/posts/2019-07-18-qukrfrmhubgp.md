@@ -3,7 +3,7 @@ title: "فکولته دانشکده شد، سیب زمینی پوتیتو!"
 date: "2019-07-18T14:06:11+03:30"
 summary: "صدرا محقق - بیایید “گاسیپ” کنیم؛ کفش “واکینگ” خریدم؛ از گروه “لفت” دادم یا “جوین” شدم؛ رفتم “مال”، لباس خریدم؛ “تکست” بده؛ “تایم”ش خوب نیست؛ بیایید امشب “فان” داشته باشیم. می‌توان این مدل جمله‌ها را تا ١٠، ٢٠ پاراگراف دیگر ادامه داد. جملاتی"
 virgool_id: "qukrfrmhubgp"
-original_url: "https://virgool.io/@mrali/%D9%81%DA%A9%D9%88%D9%84%D8%AA%D9%87-%D8%AF%D8%A7%D9%86%D8%B4%DA%A9%D8%AF%D9%87-%D8%B4%D8%AF-%D8%B3%DB%8C%D8%A8-%D8%B2%D9%85%DB%8C%D9%86%DB%8C-%D9%BE%D9%88%D8%AA%DB%8C%D8%AA%D9%88-qukrfrmhubgp"
+original_url: "https://virgool.ir/@mrali/%D9%81%DA%A9%D9%88%D9%84%D8%AA%D9%87-%D8%AF%D8%A7%D9%86%D8%B4%DA%A9%D8%AF%D9%87-%D8%B4%D8%AF-%D8%B3%DB%8C%D8%A8-%D8%B2%D9%85%DB%8C%D9%86%DB%8C-%D9%BE%D9%88%D8%AA%DB%8C%D8%AA%D9%88-qukrfrmhubgp"
 draft: false
 categories: ["جامعه، فرهنگ و اندیشه"]
 tags: ["جامعه و فرهنگ", "فناوری و اینترنت"]

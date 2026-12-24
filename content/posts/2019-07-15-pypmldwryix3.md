@@ -3,7 +3,7 @@ title: "برتری‌های زبان فارسی بر زبان عربی (بخش �
 date: "2019-07-15T00:06:48+03:30"
 summary: "«مردمی که شکست خورَد، تا زمانی که زبان خود را نیک پاس بدارد، گویی کلید زندانش را در دست دارد» در ادامه بخش نخست ، بخش دوم و پایانی نوشته‌ی پروفسور حسابی با عنوان «توانایی زبان فارسی» در بیان برتری‌های زبان فارسی بر زبان عربی بخصوص برای بیان"
 virgool_id: "pypmldwryix3"
-original_url: "https://virgool.io/@mrali/%D8%A8%D8%B1%D8%AA%D8%B1%DB%8C%D9%87%D8%A7%DB%8C-%D8%B2%D8%A8%D8%A7%D9%86-%D9%81%D8%A7%D8%B1%D8%B3%DB%8C-%D8%A8%D8%B1-%D8%B2%D8%A8%D8%A7%D9%86-%D8%B9%D8%B1%D8%A8%DB%8C-%D8%A8%D8%AE%D8%B4-%D8%AF%D9%88%D9%85-pypmldwryix3"
+original_url: "https://virgool.ir/@mrali/%D8%A8%D8%B1%D8%AA%D8%B1%DB%8C%D9%87%D8%A7%DB%8C-%D8%B2%D8%A8%D8%A7%D9%86-%D9%81%D8%A7%D8%B1%D8%B3%DB%8C-%D8%A8%D8%B1-%D8%B2%D8%A8%D8%A7%D9%86-%D8%B9%D8%B1%D8%A8%DB%8C-%D8%A8%D8%AE%D8%B4-%D8%AF%D9%88%D9%85-pypmldwryix3"
 draft: false
 categories: ["جامعه، فرهنگ و اندیشه"]
 tags: ["جامعه و فرهنگ"]

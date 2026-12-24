@@ -3,7 +3,7 @@ title: "قابلیت متحرک بودن!!! قابلیت تاشو بودن!!!"
 date: "2020-11-20T22:25:54+03:30"
 summary: "علی حسین‌زاده | اوج هنر و حرفه‌ای‌گری را اخیرا در تیزر تبلیغاتی تلویزیون میلی می‌بینیم. جایی که در یک تبلیغ حدود ۹۰ ثانیه‌ای با این عبارات فاخر و سلیس فارسی مواجه می‌شویم: قابلیت تاشو بودن!!! قابلیت متحرک بودن!!! قابلیت متحرک بودن!!! قابلیت"
 virgool_id: "dfhw6likogvc"
-original_url: "https://virgool.io/@mrali/%D9%82%D8%A7%D8%A8%D9%84%DB%8C%D8%AA-%D9%85%D8%AA%D8%AD%D8%B1%DA%A9-%D8%A8%D9%88%D8%AF%D9%86-%D9%82%D8%A7%D8%A8%D9%84%DB%8C%D8%AA-%D8%AA%D8%A7%D8%B4%D9%88-%D8%A8%D9%88%D8%AF%D9%86-dfhw6likogvc"
+original_url: "https://virgool.ir/@mrali/%D9%82%D8%A7%D8%A8%D9%84%DB%8C%D8%AA-%D9%85%D8%AA%D8%AD%D8%B1%DA%A9-%D8%A8%D9%88%D8%AF%D9%86-%D9%82%D8%A7%D8%A8%D9%84%DB%8C%D8%AA-%D8%AA%D8%A7%D8%B4%D9%88-%D8%A8%D9%88%D8%AF%D9%86-dfhw6likogvc"
 draft: false
 categories: ["جامعه، فرهنگ و اندیشه"]
 tags: ["جامعه و فرهنگ"]

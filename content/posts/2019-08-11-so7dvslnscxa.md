@@ -3,7 +3,7 @@ title: "خوش‌نویسی در رایانه!"
 date: "2019-08-11T23:58:32+03:30"
 summary: "سه قانون ساده‌ی نوشتن در موبایل و تبلت و کامپیوتر اشاره : آن‌چه می‌خوانید، راهنمایی است که بر پایه‌ی مطلبی که ۱۱ سال پیش منتشر کرده بودم تنظیم شده است. آن مطلب در این سال‌ها بی‌شماربار در اینترنت بازنشر شده و به هر طرف سر بچرخانی نشانی از آ"
 virgool_id: "so7dvslnscxa"
-original_url: "https://virgool.io/@mrali/%D8%AE%D9%88%D8%B4%D9%86%D9%88%DB%8C%D8%B3%DB%8C-%D8%AF%D8%B1-%D8%B1%D8%A7%DB%8C%D8%A7%D9%86%D9%87-so7dvslnscxa"
+original_url: "https://virgool.ir/@mrali/%D8%AE%D9%88%D8%B4%D9%86%D9%88%DB%8C%D8%B3%DB%8C-%D8%AF%D8%B1-%D8%B1%D8%A7%DB%8C%D8%A7%D9%86%D9%87-so7dvslnscxa"
 draft: false
 categories: ["سفر، فناوری و محیط‌زیست"]
 tags: ["فناوری و اینترنت", "آب و محیط زیست"]

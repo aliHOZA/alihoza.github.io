@@ -3,7 +3,7 @@ title: "جعفر خان از فرنگ آمدن!"
 date: "2025-03-02T17:32:19+03:30"
 summary: "جعفرخان به تازگی از پاریس برگشته و مظاهر مدرنیته را اقتباس کرده. جعفرخان یکی درمیان کلمات فرانسوی می‌پراند؛ توله‌سگ دارد؛ لباس برازنده و مرتبی پوشیده؛ نگران «میکروب»های در هواست و... میز (Ms) الناز سخاییان، منیجینگ دیرکتور نستله در آیران!!!"
 virgool_id: "lksrzwkbqird"
-original_url: "https://virgool.io/@mrali/%D8%AC%D8%B9%D9%81%D8%B1-%D8%AE%D8%A7%D9%86-%D8%A7%D8%B2-%D9%81%D8%B1%D9%86%DA%AF-%D8%A2%D9%85%D8%AF%D9%86-lksrzwkbqird"
+original_url: "https://virgool.ir/@mrali/%D8%AC%D8%B9%D9%81%D8%B1-%D8%AE%D8%A7%D9%86-%D8%A7%D8%B2-%D9%81%D8%B1%D9%86%DA%AF-%D8%A2%D9%85%D8%AF%D9%86-lksrzwkbqird"
 draft: false
 categories: ["جامعه، فرهنگ و اندیشه"]
 tags: ["جامعه و فرهنگ"]

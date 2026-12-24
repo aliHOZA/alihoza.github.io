@@ -3,7 +3,7 @@ title: "سپر انسانی | به خاطر فوت یک بیمار دیابتی"
 date: "2020-10-20T18:56:13+03:30"
 summary: "سؤال پرسیده‌اند (استفتا کرده‌اند) که: اگر در جنگ نیروهای باطل عده‌ای از مسلمانان را سپر قرار دهند آیا کشتن مسلمان مذکور جائز است یا خیر؟ و پاسخ داده‌اند: اگر دفاع از اسلام و مسلمین و سرکوب کردن مهاجمین متوقف بر آن باشد جائز است. علی حسین‌زا"
 virgool_id: "fjexf7ikbbyf"
-original_url: "https://virgool.io/@mrali/%D8%B3%D9%BE%D8%B1-%D8%A7%D9%86%D8%B3%D8%A7%D9%86%DB%8C-%D8%A8%D9%87-%D8%AE%D8%A7%D8%B7%D8%B1-%D9%81%D9%88%D8%AA-%DB%8C%DA%A9-%D8%A8%DB%8C%D9%85%D8%A7%D8%B1-%D8%AF%DB%8C%D8%A7%D8%A8%D8%AA%DB%8C-fjexf7ikbbyf"
+original_url: "https://virgool.ir/@mrali/%D8%B3%D9%BE%D8%B1-%D8%A7%D9%86%D8%B3%D8%A7%D9%86%DB%8C-%D8%A8%D9%87-%D8%AE%D8%A7%D8%B7%D8%B1-%D9%81%D9%88%D8%AA-%DB%8C%DA%A9-%D8%A8%DB%8C%D9%85%D8%A7%D8%B1-%D8%AF%DB%8C%D8%A7%D8%A8%D8%AA%DB%8C-fjexf7ikbbyf"
 draft: false
 categories: ["سیاست و روابط بین‌الملل", "اقتصاد، نفت و انرژی"]
 tags: ["نفت و انرژی", "جنگ و صلح"]

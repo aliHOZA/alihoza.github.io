@@ -3,7 +3,7 @@ title: "حکم مسعود پزشکیان و ترک عادت جمهوری اسل�
 date: "2025-04-07T16:26:10+03:30"
 summary: "مسعود پزشکیان و شهرام دبیری شهرام دبیری معاون پارلمانی دولت چهاردهم در تعطیلات نوروز ۱۴۰۴ با هماهنگی و هزینه شخصی خود به قطب جنوب سفر می‌کند. سفری که بنا به برخی گمانه‌زنی‌ها احتمالا تا ۴۰ هزار دلار (حدود چهار میلیارد تومان به پول امروز) هز"
 virgool_id: "jngcgwckxxrd"
-original_url: "https://virgool.io/@mrali/%D9%85%D8%B3%D8%B9%D9%88%D8%AF-%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C%D8%A7%D9%86-%D9%88-%D8%AA%D8%B1%DA%A9-%D8%B9%D8%A7%D8%AF%D8%AA-%D8%AC%D9%85%D9%87%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C-jngcgwckxxrd"
+original_url: "https://virgool.ir/@mrali/%D9%85%D8%B3%D8%B9%D9%88%D8%AF-%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C%D8%A7%D9%86-%D9%88-%D8%AA%D8%B1%DA%A9-%D8%B9%D8%A7%D8%AF%D8%AA-%D8%AC%D9%85%D9%87%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C-jngcgwckxxrd"
 draft: false
 categories: ["سیاست و روابط بین‌الملل"]
 tags: ["جمهوری اسلامی", "مردم"]

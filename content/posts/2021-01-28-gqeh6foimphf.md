@@ -3,7 +3,7 @@ title: "عطر سنبل عطر کاج، کتابی خواندنی"
 date: "2021-01-28T13:15:23+03:30"
 summary: "عطر سنبل، عطر كاج نام فارسی كتاب Funny in farsi نوشته‌ی فیروزه جزایری دوما است که در ايران ترجمه و منتشر شده است. اين اثر يكی از كتاب‌های پر فروش آمريكا در سال‌های گذشته بوده و جوايز متعددی از جمله يكی از سه كانديدای نهایی جايزه تریر (معتبر"
 virgool_id: "gqeh6foimphf"
-original_url: "https://virgool.io/@mrali/%D8%B9%D8%B7%D8%B1-%D8%B3%D9%86%D8%A8%D9%84-%D8%B9%D8%B7%D8%B1-%DA%A9%D8%A7%D8%AC-%DA%A9%D8%AA%D8%A7%D8%A8%DB%8C-%D8%AE%D9%88%D8%A7%D9%86%D8%AF%D9%86%DB%8C-gqeh6foimphf"
+original_url: "https://virgool.ir/@mrali/%D8%B9%D8%B7%D8%B1-%D8%B3%D9%86%D8%A8%D9%84-%D8%B9%D8%B7%D8%B1-%DA%A9%D8%A7%D8%AC-%DA%A9%D8%AA%D8%A7%D8%A8%DB%8C-%D8%AE%D9%88%D8%A7%D9%86%D8%AF%D9%86%DB%8C-gqeh6foimphf"
 draft: false
 categories: ["جامعه، فرهنگ و اندیشه"]
 tags: ["جامعه و فرهنگ"]

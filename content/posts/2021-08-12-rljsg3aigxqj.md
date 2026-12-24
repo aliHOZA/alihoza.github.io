@@ -3,7 +3,7 @@ title: "اینجا چه کسانی را بالای سر می‌برند؟!"
 date: "2021-08-12T12:07:44+03:30"
 summary: "? یکم میرزا حسین‌خان سپهسالار میرزا حسین‌خان سپهسالار، فقط برای دو سال صدراعظم ناصرالدین شاه بود (۲۰ سال بعد از کشتن امیرکبیر؛ دیگر صدراعظم مصلح ناصرالدین شاه). تأسیس دارالشورای کبری، تأسیس پستخانه و انتشار تمبر پستی، تقویت دارالفنون، تأسیس"
 virgool_id: "rljsg3aigxqj"
-original_url: "https://virgool.io/@mrali/%D8%A7%DB%8C%D9%86%D8%AC%D8%A7-%DA%86%D9%87-%DA%A9%D8%B3%D8%A7%D9%86%DB%8C-%D8%B1%D8%A7-%D8%A8%D8%A7%D9%84%D8%A7%DB%8C-%D8%B3%D8%B1-%D9%85%DB%8C-%D8%A8%D8%B1%D9%86%D8%AF-rljsg3aigxqj"
+original_url: "https://virgool.ir/@mrali/%D8%A7%DB%8C%D9%86%D8%AC%D8%A7-%DA%86%D9%87-%DA%A9%D8%B3%D8%A7%D9%86%DB%8C-%D8%B1%D8%A7-%D8%A8%D8%A7%D9%84%D8%A7%DB%8C-%D8%B3%D8%B1-%D9%85%DB%8C-%D8%A8%D8%B1%D9%86%D8%AF-rljsg3aigxqj"
 draft: false
 categories: ["جامعه، فرهنگ و اندیشه"]
 tags: ["شاه", "جامعه و فرهنگ"]

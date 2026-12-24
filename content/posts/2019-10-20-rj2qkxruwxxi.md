@@ -3,7 +3,7 @@ title: "بیمارستان‌های آمریکا"
 date: "2019-10-20T18:12:01+03:30"
 summary: "فرهاد کاشانی - یکی از دوستان بسیار خوب از من خواستند که مقاله‌ای راجع به بیمارستان‌های امریکا بنویسم. بیمارستان‌ها در امریکا همانند ایران، یا وابسته به یک دانشگاه هستند مانند بیمارستان استنفورد که هر دو‌ دختر من آنجا بدنیا آمده‌اند، یا متعل"
 virgool_id: "rj2qkxruwxxi"
-original_url: "https://virgool.io/@mrali/%D8%A8%DB%8C%D9%85%D8%A7%D8%B1%D8%B3%D8%AA%D8%A7%D9%86%D9%87%D8%A7%DB%8C-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-rj2qkxruwxxi"
+original_url: "https://virgool.ir/@mrali/%D8%A8%DB%8C%D9%85%D8%A7%D8%B1%D8%B3%D8%AA%D8%A7%D9%86%D9%87%D8%A7%DB%8C-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-rj2qkxruwxxi"
 draft: false
 categories: ["سیاست و روابط بین‌الملل"]
 tags: []

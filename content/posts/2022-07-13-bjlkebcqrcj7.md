@@ -3,7 +3,7 @@ title: "قانون؛ نه رعایت شد و نه لغو گردید!"
 date: "2022-07-13T12:18:59+03:30"
 summary: "آرمان امیری | یادداشت زیر را شش سال پیش منتشر کرده بودم. متاسفانه از آن زمان تا به امروز هیچ تحول مثبتی نه در قانون‌گرایی و نه در رویکرد خشونت‌گرای نهادهای امنیتی ایجاد نشده است، آنقدر که در مواجهه با موج جدیدی از برخورد پلیس با متهمان به ا"
 virgool_id: "bjlkebcqrcj7"
-original_url: "https://virgool.io/@mrali/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%86%D9%87-%D8%B1%D8%B9%D8%A7%DB%8C%D8%AA-%D8%B4%D8%AF-%D9%88-%D9%86%D9%87-%D9%84%D8%BA%D9%88-%DA%AF%D8%B1%D8%AF%DB%8C%D8%AF-bjlkebcqrcj7"
+original_url: "https://virgool.ir/@mrali/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%86%D9%87-%D8%B1%D8%B9%D8%A7%DB%8C%D8%AA-%D8%B4%D8%AF-%D9%88-%D9%86%D9%87-%D9%84%D8%BA%D9%88-%DA%AF%D8%B1%D8%AF%DB%8C%D8%AF-bjlkebcqrcj7"
 draft: false
 categories: ["جامعه، فرهنگ و اندیشه"]
 tags: ["جامعه و فرهنگ"]

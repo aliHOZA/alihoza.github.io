@@ -3,7 +3,7 @@ title: "تب شطرنج"
 date: "2020-12-01T17:36:40+03:30"
 summary: "شیوا فرهمند راد | با نمایش سریال «گامبی وزیر» ‏The Queen's Gambit‏ در شبکه‌ی ‏Netflix‏ باری دیگر تب شطرنج ‏جهانی را فرا گرفته‌است. موضوع این سریال داستان دختری یتیم است که در پرورشگاه ویژه‌ی ‏دختران با دیدن صفحه‌ی شطرنج مرد سرایدار، پنجره‌ا"
 virgool_id: "nlae2fplwtzj"
-original_url: "https://virgool.io/@mrali/%D8%AA%D8%A8-%D8%B4%D8%B7%D8%B1%D9%86%D8%AC-nlae2fplwtzj"
+original_url: "https://virgool.ir/@mrali/%D8%AA%D8%A8-%D8%B4%D8%B7%D8%B1%D9%86%D8%AC-nlae2fplwtzj"
 draft: false
 categories: ["جامعه، فرهنگ و اندیشه"]
 tags: ["جامعه و فرهنگ"]

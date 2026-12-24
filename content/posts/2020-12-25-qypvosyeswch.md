@@ -3,7 +3,7 @@ title: "ببر خال‌خالی، پلنگ راه‌راه!"
 date: "2020-12-25T21:26:39+03:30"
 summary: "بعدتر کشف می‌کنم که در زمان اتحاد جماهیر شوروی در کتب درسی جایی پلنگ و ببر فارسی را حزب کمونیست برعکس نقاشی کرده بوده و... کدام ببر است؟ کدام پلنگ؟ دوست تاجیک پرسید چرا شما به ببر می‌گوئید پلنگ؟! یادم می‌آید که یک‌بار در سفری کاری مهمانِ دو"
 virgool_id: "qypvosyeswch"
-original_url: "https://virgool.io/@mrali/%D8%A8%D8%A8%D8%B1-%D8%AE%D8%A7%D9%84%D8%AE%D8%A7%D9%84%DB%8C-%D9%BE%D9%84%D9%86%DA%AF-%D8%B1%D8%A7%D9%87%D8%B1%D8%A7%D9%87-qypvosyeswch"
+original_url: "https://virgool.ir/@mrali/%D8%A8%D8%A8%D8%B1-%D8%AE%D8%A7%D9%84%D8%AE%D8%A7%D9%84%DB%8C-%D9%BE%D9%84%D9%86%DA%AF-%D8%B1%D8%A7%D9%87%D8%B1%D8%A7%D9%87-qypvosyeswch"
 draft: false
 categories: ["سفر، فناوری و محیط‌زیست"]
 tags: ["فناوری و اینترنت", "آب و محیط زیست"]

@@ -3,7 +3,7 @@ title: "مغالطه چیست؟ ۱۰ مغالطه رایج"
 date: "2020-12-10T13:04:28+03:30"
 summary: "مغالطه به زبان آدمیزاد اگر اولین بار است که به واژه مغالطه (مُ لِ طِ) برمی‌خورید، احتمالا مطالب این پست جمع و جور اهمیت به سزایی در زندگی شما خواهند داشت. اگر هم استاد تشخیص مغالطه هستید، خب یک مرور کلی ضرری ندارد. در ابتدا ببینیم اصلا این "
 virgool_id: "zpjzybactybz"
-original_url: "https://virgool.io/@mrali/%D9%85%D8%BA%D8%A7%D9%84%D8%B7%D9%87-%DA%86%DB%8C%D8%B3%D8%AA-%DB%B1%DB%B0-%D9%85%D8%BA%D8%A7%D9%84%D8%B7%D9%87-%D8%B1%D8%A7%DB%8C%D8%AC-zpjzybactybz"
+original_url: "https://virgool.ir/@mrali/%D9%85%D8%BA%D8%A7%D9%84%D8%B7%D9%87-%DA%86%DB%8C%D8%B3%D8%AA-%DB%B1%DB%B0-%D9%85%D8%BA%D8%A7%D9%84%D8%B7%D9%87-%D8%B1%D8%A7%DB%8C%D8%AC-zpjzybactybz"
 draft: false
 categories: ["جامعه، فرهنگ و اندیشه"]
 tags: ["جامعه و فرهنگ", "تفکر نقاد", "مردم", "انتخابات"]

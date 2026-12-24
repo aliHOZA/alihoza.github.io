@@ -3,7 +3,7 @@ title: "ایران و سرمایه‌داری مافیایی: نمونه‌ی خ
 date: "2021-10-13T18:05:57+03:30"
 summary: "از صفر تا صد پرونده اختلاس ۳ هزار میلیاردی محمودرضا خاوری محمودرضا خاوری و... نسخه‌ی پی دی اف (PDF): ahmad seyf – Iran and Mafia Capitalism احمد سیف | پیش از آن که به بررسی سرمایه‌داری مافیایی در ایران بپردازم باید بین موارد فساد در میان ای"
 virgool_id: "tuhjrsemjuzr"
-original_url: "https://virgool.io/@mrali/%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%88-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%D8%AF%D8%A7%D8%B1%DB%8C-%D9%85%D8%A7%D9%81%DB%8C%D8%A7%DB%8C%DB%8C-%D9%86%D9%85%D9%88%D9%86%D9%87-%DB%8C-%D8%AE%D8%A7%D9%88%D8%B1%DB%8C-%D8%A8%D8%AE%D8%B4-%D8%A7%D9%88%D9%84-tuhjrsemjuzr"
+original_url: "https://virgool.ir/@mrali/%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%88-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%D8%AF%D8%A7%D8%B1%DB%8C-%D9%85%D8%A7%D9%81%DB%8C%D8%A7%DB%8C%DB%8C-%D9%86%D9%85%D9%88%D9%86%D9%87-%DB%8C-%D8%AE%D8%A7%D9%88%D8%B1%DB%8C-%D8%A8%D8%AE%D8%B4-%D8%A7%D9%88%D9%84-tuhjrsemjuzr"
 draft: false
 categories: ["اقتصاد، نفت و انرژی"]
 tags: ["نفت و انرژی", "فساد اقتصادی", "صنعت و تولید", "تحریم‌ها"]

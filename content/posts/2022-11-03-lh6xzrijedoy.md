@@ -3,7 +3,7 @@ title: "کدام نهاد پاسخگوی اقدامات «لباس‌شخصی‌
 date: "2022-11-03T23:21:12+03:30"
 summary: "نامه سرگشاده دکتر صادق زیباکلام به سخنگوی دولت درباره لباس‌شخصی‌ها جناب آقای دکتر علی بهادری جهرمی سخنگوی محترم دولت سیزدهم با سلام و عرض ادب نامه سرگشاده صادق زیباکلام به سخنگوی دولت بعنوان یک دانشگاهی معتقد به آزادی بیان، از اینکه نتوانست"
 virgool_id: "lh6xzrijedoy"
-original_url: "https://virgool.io/@mrali/%DA%A9%D8%AF%D8%A7%D9%85-%D9%86%D9%87%D8%A7%D8%AF-%D9%BE%D8%A7%D8%B3%D8%AE%DA%AF%D9%88%DB%8C-%D8%A7%D9%82%D8%AF%D8%A7%D9%85%D8%A7%D8%AA-%D9%84%D8%A8%D8%A7%D8%B3-%D8%B4%D8%AE%D8%B5%DB%8C-%D9%87%D8%A7-%D8%A7%D8%B3%D8%AA-lh6xzrijedoy"
+original_url: "https://virgool.ir/@mrali/%DA%A9%D8%AF%D8%A7%D9%85-%D9%86%D9%87%D8%A7%D8%AF-%D9%BE%D8%A7%D8%B3%D8%AE%DA%AF%D9%88%DB%8C-%D8%A7%D9%82%D8%AF%D8%A7%D9%85%D8%A7%D8%AA-%D9%84%D8%A8%D8%A7%D8%B3-%D8%B4%D8%AE%D8%B5%DB%8C-%D9%87%D8%A7-%D8%A7%D8%B3%D8%AA-lh6xzrijedoy"
 draft: false
 categories: ["جامعه، فرهنگ و اندیشه"]
 tags: ["جامعه و فرهنگ"]

@@ -3,7 +3,7 @@ title: "بهترین کتاب‌های سال در حوزه‌ی ادبیات ج
 date: "2024-09-24T22:24:19+03:30"
 summary: "مهرداد اصیل | از میان آثار حوزه‌ی ادبیات جهان که سال ۱۴۰۲ به فارسی ترجمه و منتشر شده، ۱۰ کتاب را به‌عنوان «کتاب‌های برتر سال» انتخاب و معرفی کرده که در ادامه می‌خوانید.* مهرداد برایم نوشته که سال ۱۴۰۲ سالِ کم‌کتابی نبود و ناشرها هم خیلی فعا"
 virgool_id: "xkupijqo7xyu"
-original_url: "https://virgool.io/@mrali/%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%DA%A9%D8%AA%D8%A7%D8%A8-%D9%87%D8%A7%DB%8C-%D8%B3%D8%A7%D9%84-%D8%AF%D8%B1-%D8%AD%D9%88%D8%B2%D9%87-%DB%8C-%D8%A7%D8%AF%D8%A8%DB%8C%D8%A7%D8%AA-%D8%AC%D9%87%D8%A7%D9%86-%D9%88-%D9%81%D9%87%D8%B1%D8%B3%D8%AA%DB%8C-%D8%A7%D8%B2-%D8%AF%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7%DB%8C-%D8%AE%D9%88%D8%A8-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C-xkupijqo7xyu"
+original_url: "https://virgool.ir/@mrali/%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%DA%A9%D8%AA%D8%A7%D8%A8-%D9%87%D8%A7%DB%8C-%D8%B3%D8%A7%D9%84-%D8%AF%D8%B1-%D8%AD%D9%88%D8%B2%D9%87-%DB%8C-%D8%A7%D8%AF%D8%A8%DB%8C%D8%A7%D8%AA-%D8%AC%D9%87%D8%A7%D9%86-%D9%88-%D9%81%D9%87%D8%B1%D8%B3%D8%AA%DB%8C-%D8%A7%D8%B2-%D8%AF%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7%DB%8C-%D8%AE%D9%88%D8%A8-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C-xkupijqo7xyu"
 draft: false
 categories: ["جامعه، فرهنگ و اندیشه"]
 tags: ["جامعه و فرهنگ", "جنگ و صلح", "روسیه"]

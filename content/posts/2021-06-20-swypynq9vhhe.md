@@ -3,7 +3,7 @@ title: "داستان موفقیت من در مهاجرت به اتیوپی!"
 date: "2021-06-20T16:44:13+03:30"
 summary: "Crisis of Iran: Water, Migration, Sanctions, Al-Mesbar Center علی حسین‌زاده | افتخار از این بالاتر که ما هر روز و همه‌جا از جمله در همین ویرگول تیترهای این‌چنینی می‌بینیم: داستان مهاجرت او (!) به استونی - خیلی هم از این پست استقبال شده. و م"
 virgool_id: "swypynq9vhhe"
-original_url: "https://virgool.io/@mrali/%D8%AF%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%85%D9%88%D9%81%D9%82%DB%8C%D8%AA-%D9%85%D9%86-%D8%AF%D8%B1-%D9%85%D9%87%D8%A7%D8%AC%D8%B1%D8%AA-%D8%A8%D9%87-%D8%A7%D8%AA%DB%8C%D9%88%D9%BE%DB%8C-swypynq9vhhe"
+original_url: "https://virgool.ir/@mrali/%D8%AF%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%85%D9%88%D9%81%D9%82%DB%8C%D8%AA-%D9%85%D9%86-%D8%AF%D8%B1-%D9%85%D9%87%D8%A7%D8%AC%D8%B1%D8%AA-%D8%A8%D9%87-%D8%A7%D8%AA%DB%8C%D9%88%D9%BE%DB%8C-swypynq9vhhe"
 draft: false
 categories: ["سیاست و روابط بین‌الملل"]
 tags: ["مردم"]

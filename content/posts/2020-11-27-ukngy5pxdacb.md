@@ -3,7 +3,7 @@ title: "مدارا کنیم"
 date: "2020-11-27T13:05:44+03:30"
 summary: "علی حسین‌زاده: ۱- با یکی از آشنایان که سرهنگ بازنشسته سپاه است در خصوص حق آزادی حجاب صحبت می‌کردیم. بحث که بالا گرفت یک‌دفعه گفت تو که این اعتقاد را داری از خودت شروع کن و خواهر مادرت رو آنطور که میگویی بفرست توی کوچه و جامعه!!! ۲- در همین "
 virgool_id: "ukngy5pxdacb"
-original_url: "https://virgool.io/@mrali/%D9%85%D8%AF%D8%A7%D8%B1%D8%A7-%DA%A9%D9%86%DB%8C%D9%85-ukngy5pxdacb"
+original_url: "https://virgool.ir/@mrali/%D9%85%D8%AF%D8%A7%D8%B1%D8%A7-%DA%A9%D9%86%DB%8C%D9%85-ukngy5pxdacb"
 draft: false
 categories: ["جامعه، فرهنگ و اندیشه"]
 tags: ["جامعه و فرهنگ"]

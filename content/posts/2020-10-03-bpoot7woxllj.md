@@ -3,7 +3,7 @@ title: "تنها تا ۱۵ مهر وقت دارید..."
 date: "2020-10-03T21:24:50+03:30"
 summary: "علی حسین‌زاده | تنها تا ۱۵ مهر وقت دارید تا با اهدای عکس‌های خود از یادمان‌های ایران هم به ویکی‌پدیا کمک کنید و هم در بزرگترین مسابقه عکاسی دنیا شرکت کنید. ویکی دوستدار یادمان‌ها ۲۰۲۰ ایران ایران بیش از ۲۶هزار یادمان ثبت‌شده‌ی ملی دارد. فهر"
 virgool_id: "bpoot7woxllj"
-original_url: "https://virgool.io/@mrali/%D8%AA%D9%86%D9%87%D8%A7-%D8%AA%D8%A7-%DB%B1%DB%B5-%D9%85%D9%87%D8%B1-%D9%88%D9%82%D8%AA-%D8%AF%D8%A7%D8%B1%DB%8C%D8%AF-bpoot7woxllj"
+original_url: "https://virgool.ir/@mrali/%D8%AA%D9%86%D9%87%D8%A7-%D8%AA%D8%A7-%DB%B1%DB%B5-%D9%85%D9%87%D8%B1-%D9%88%D9%82%D8%AA-%D8%AF%D8%A7%D8%B1%DB%8C%D8%AF-bpoot7woxllj"
 draft: false
 categories: ["جامعه، فرهنگ و اندیشه"]
 tags: ["جامعه و فرهنگ"]

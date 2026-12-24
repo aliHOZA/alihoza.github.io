@@ -3,7 +3,7 @@ title: "رونالدوی ما اسمش «دایی» است"
 date: "2021-06-24T01:34:04+03:30"
 summary: "هر آسمانی دل در گرو ستاره‌های خودش دارد. رونالدو فوتبال پرتغال را روشن می‌کند و دمش هم گرم برای ما اما علی دایی آقای ابدی همه رکوردهاست. Ali Daei رسول بهروش | ‌ حالا دیگر همه می‌دانند که رکورد گل‌های زده علی دایی در مسابقات ملی به‌ زودی شکس"
 virgool_id: "blogffpnyjfm"
-original_url: "https://virgool.io/@mrali/%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88%DB%8C-%D9%85%D8%A7-%D8%A7%D8%B3%D9%85%D8%B4-%D8%AF%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B3%D8%AA-blogffpnyjfm"
+original_url: "https://virgool.ir/@mrali/%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88%DB%8C-%D9%85%D8%A7-%D8%A7%D8%B3%D9%85%D8%B4-%D8%AF%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B3%D8%AA-blogffpnyjfm"
 draft: false
 categories: ["جامعه، فرهنگ و اندیشه"]
 tags: ["جامعه و فرهنگ", "مردم"]

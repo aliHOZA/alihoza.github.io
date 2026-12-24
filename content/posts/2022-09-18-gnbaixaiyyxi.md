@@ -3,7 +3,7 @@ title: "چند «مهسا» کشته شوند خواهیم گفت بس است؟"
 date: "2022-09-18T14:43:42+03:30"
 summary: "مهسا امینی صادق زیباکلام | باب دیلن در ترانه‌ی معروفی علیه جنگ آمریکا در ویتنام می‌گوید: چقدر پدر و مادر باید کشته شوند تا ما بگوییم خیلی‌ها یتیم شدند؟ چقدر خانه باید خراب شود تا ما بگوییم خیلی خانه خراب شده است؟ چقدر آدم باید کشته شود تا م"
 virgool_id: "gnbaixaiyyxi"
-original_url: "https://virgool.io/@mrali/%DA%86%D9%86%D8%AF-%D9%85%D9%87%D8%B3%D8%A7-%DA%A9%D8%B4%D8%AA%D9%87-%D8%B4%D9%88%D9%86%D8%AF-%D8%AE%D9%88%D8%A7%D9%87%DB%8C%D9%85-%DA%AF%D9%81%D8%AA-%D8%A8%D8%B3-%D8%A7%D8%B3%D8%AA-gnbaixaiyyxi"
+original_url: "https://virgool.ir/@mrali/%DA%86%D9%86%D8%AF-%D9%85%D9%87%D8%B3%D8%A7-%DA%A9%D8%B4%D8%AA%D9%87-%D8%B4%D9%88%D9%86%D8%AF-%D8%AE%D9%88%D8%A7%D9%87%DB%8C%D9%85-%DA%AF%D9%81%D8%AA-%D8%A8%D8%B3-%D8%A7%D8%B3%D8%AA-gnbaixaiyyxi"
 draft: false
 categories: ["سیاست و روابط بین‌الملل"]
 tags: ["جنگ و صلح"]

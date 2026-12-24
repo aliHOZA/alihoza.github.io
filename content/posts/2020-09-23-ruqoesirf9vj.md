@@ -3,7 +3,7 @@ title: "سرگذشت یک عراقی که نروژ را از بلای نفت ن�
 date: "2020-09-23T19:16:18+03:30"
 summary: "تصویر زیر مربوط به وب‌سایت صندوق نفت نروژ با نام Oljefondet است رقم موجود در صندوق را به صورت لحظه‌ای و به‌روز و برای همه به طور شفاف قرار داده‌اند: ارزش صندوق نفت نروژ در ۲ مهر ۱۳۹۹ موجودی صندوق نفت نروژ، همین امروز بیش از ۱۰ تریلیون کرون،"
 virgool_id: "ruqoesirf9vj"
-original_url: "https://virgool.io/@mrali/%D8%B3%D8%B1%DA%AF%D8%B0%D8%B4%D8%AA-%DB%8C%DA%A9-%D8%B9%D8%B1%D8%A7%D9%82%DB%8C-%DA%A9%D9%87-%D9%86%D8%B1%D9%88%DA%98-%D8%B1%D8%A7-%D8%A7%D8%B2-%D8%A8%D9%84%D8%A7%DB%8C-%D9%86%D9%81%D8%AA-%D9%86%D8%AC%D8%A7%D8%AA-%D8%AF%D8%A7%D8%AF-%DB%B1-ruqoesirf9vj"
+original_url: "https://virgool.ir/@mrali/%D8%B3%D8%B1%DA%AF%D8%B0%D8%B4%D8%AA-%DB%8C%DA%A9-%D8%B9%D8%B1%D8%A7%D9%82%DB%8C-%DA%A9%D9%87-%D9%86%D8%B1%D9%88%DA%98-%D8%B1%D8%A7-%D8%A7%D8%B2-%D8%A8%D9%84%D8%A7%DB%8C-%D9%86%D9%81%D8%AA-%D9%86%D8%AC%D8%A7%D8%AA-%D8%AF%D8%A7%D8%AF-%DB%B1-ruqoesirf9vj"
 draft: false
 categories: ["اقتصاد، نفت و انرژی"]
 tags: ["نفت و انرژی", "صنعت و تولید"]

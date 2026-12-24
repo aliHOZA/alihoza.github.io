@@ -3,7 +3,7 @@ title: "عصاره رذایل بشریت"
 date: "2018-10-13T01:49:34+03:30"
 summary: "به مناسبت پشیمانی جعفر والی از بازی در سریال معمای شاه خوشبختانه هنوز آنقدر از انقلاب نگذشته که کسی دوران پیش از آن را به یاد نیاورد. بنابراین شمار آنان که می‌توانند صرفا با اتکا به مشاهدات و تجربیات شخصی خود به تاریخ‌نگاری رسمی اعتراض کنند"
 virgool_id: "ggolzfmnvuss"
-original_url: "https://virgool.io/@mrali/%D8%B9%D8%B5%D8%A7%D8%B1%D9%87-%D8%B1%D8%B0%D8%A7%DB%8C%D9%84-%D8%A8%D8%B4%D8%B1%DB%8C-ggolzfmnvuss"
+original_url: "https://virgool.ir/@mrali/%D8%B9%D8%B5%D8%A7%D8%B1%D9%87-%D8%B1%D8%B0%D8%A7%DB%8C%D9%84-%D8%A8%D8%B4%D8%B1%DB%8C-ggolzfmnvuss"
 draft: false
 categories: ["تاریخ ایران و جهان"]
 tags: ["شاه", "تاریخ ایران"]

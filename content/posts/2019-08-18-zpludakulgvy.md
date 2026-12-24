@@ -3,7 +3,7 @@ title: "جامعه پزشکی تسلیت!"
 date: "2019-08-18T18:37:33+03:30"
 summary: "سازمان امور مالیاتی کشور تلاش کرده بود در راستای اجرای قانون، همه پزشکان، پیراپزشکان، داروسازان و دیگر پیشه‌های مرتبط با درمان را به کاربرد دستگاه‌های خودپرداز وا دارد. با این شیوه، میزان [قابل توجهی از] درآمد آنان آشکار شده و بر پایه آن، م"
 virgool_id: "zpludakulgvy"
-original_url: "https://virgool.io/@mrali/%D8%AC%D8%A7%D9%85%D8%B9%D9%87-%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C-%D8%AA%D8%B3%D9%84%DB%8C%D8%AA-zpludakulgvy"
+original_url: "https://virgool.ir/@mrali/%D8%AC%D8%A7%D9%85%D8%B9%D9%87-%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C-%D8%AA%D8%B3%D9%84%DB%8C%D8%AA-zpludakulgvy"
 draft: false
 categories: ["جامعه، فرهنگ و اندیشه"]
 tags: ["جامعه و فرهنگ"]

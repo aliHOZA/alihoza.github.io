@@ -3,7 +3,7 @@ title: "چگونه تتلو می‌تواند همزمان عشق و نفرت م
 date: "2021-01-23T14:58:32+03:30"
 summary: "تتلو و حواشی‌ای که در سال گذشته ساخته است منجر به واکنش بسیاری از منتقدین و نویسنده‌ها شده است، اما در متن پیش‌رو نویسنده به سوالی جدید در رابطه با این خواننده می‌پردازد: «چگونه تتلو می‌تواند همزمان عشق و نفرت مردم را بر‌انگیزد؟» گل‌آسا حاج"
 virgool_id: "rljx3whjxbyh"
-original_url: "https://virgool.io/@mrali/%D8%AA%D8%AA%D9%84%DB%8C%D8%AA%DB%8C-%D8%B2%D9%86%D8%A7%D9%86%D9%87-%D9%88-%D9%85%D8%B1%D8%AF%D8%A7%D9%86%DA%AF%DB%8C-%D8%AA%D8%AA%D9%84%D9%88-rljx3whjxbyh"
+original_url: "https://virgool.ir/@mrali/%D8%AA%D8%AA%D9%84%DB%8C%D8%AA%DB%8C-%D8%B2%D9%86%D8%A7%D9%86%D9%87-%D9%88-%D9%85%D8%B1%D8%AF%D8%A7%D9%86%DA%AF%DB%8C-%D8%AA%D8%AA%D9%84%D9%88-rljx3whjxbyh"
 draft: false
 categories: ["جامعه، فرهنگ و اندیشه"]
 tags: ["مردم", "جامعه و فرهنگ"]

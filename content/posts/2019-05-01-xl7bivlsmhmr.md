@@ -3,7 +3,7 @@ title: "آیا باید از چین ترسید؟"
 date: "2019-05-01T23:30:32+03:30"
 summary: "عصر نوین روابط بین‌المللی در جهان لوموند دیپلوماتیک : پانزده سال دیگر، اقتصاد چین از اقتصاد ایالات متحده پیشی خواهد گرفت و به صورت قدرتمندترین اقتصاد جهان درخواهد آمد. با نزدیک شدن زمان موعود، نوعی اتفاق نظر در واشنگتن شکل می‌گیرد: چین مناف"
 virgool_id: "xl7bivlsmhmr"
-original_url: "https://virgool.io/@mrali/%D8%A2%DB%8C%D8%A7-%D8%A8%D8%A7%DB%8C%D8%AF-%D8%A7%D8%B2-%DA%86%DB%8C%D9%86-%D8%AA%D8%B1%D8%B3%DB%8C%D8%AF-xl7bivlsmhmr"
+original_url: "https://virgool.ir/@mrali/%D8%A2%DB%8C%D8%A7-%D8%A8%D8%A7%DB%8C%D8%AF-%D8%A7%D8%B2-%DA%86%DB%8C%D9%86-%D8%AA%D8%B1%D8%B3%DB%8C%D8%AF-xl7bivlsmhmr"
 draft: false
 categories: ["سیاست و روابط بین‌الملل"]
 tags: ["چین", "مردم", "جامعه و فرهنگ", "فناوری و اینترنت", "جنگ و صلح"]

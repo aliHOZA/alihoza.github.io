@@ -3,7 +3,7 @@ title: "دربی ایتالیا (Derby d'Italia)"
 date: "2019-10-06T08:35:38+03:30"
 summary: "به مناسبت بازی امشب یوونتوس - اینتر مصاف بیانکونری و نراتزوی همیشه از حساسیت و هیجان خاصی برخوردار بوده، رقابتی که از سال ۱۹۶۷ به دربی ایتالیا مشهور شد. در آن سال‌ها یووه و اینتر جز بهترین تیم‌های کشور محسوب می‌شدند و شرایط بسیار خوبی داشتن"
 virgool_id: "kdfxnwgfgjmr"
-original_url: "https://virgool.io/@mrali/%D8%AF%D8%B1%D8%A8%DB%8C-%D8%A7%DB%8C%D8%AA%D8%A7%D9%84%DB%8C%D8%A7-kdfxnwgfgjmr"
+original_url: "https://virgool.ir/@mrali/%D8%AF%D8%B1%D8%A8%DB%8C-%D8%A7%DB%8C%D8%AA%D8%A7%D9%84%DB%8C%D8%A7-kdfxnwgfgjmr"
 draft: false
 categories: ["جامعه، فرهنگ و اندیشه"]
 tags: ["جامعه و فرهنگ"]

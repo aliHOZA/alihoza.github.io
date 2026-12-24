@@ -3,7 +3,7 @@ title: "رانت ۱۰۰۰ میلیاردی طرح صیانت"
 date: "2021-08-01T01:04:35+03:30"
 summary: "سفره خوبی برای نورچشمی‌ها پهن شده است نیما نامداری | نهایتا بعد از حرف و حدیث فراوان و با وجود مخالفت صریح نهادهای صنفی و مدنی، افکار عمومی و نیز کسب‌وکارهای آنلاین، مجلس تصویب کرد که طرح موسوم به صیانت از کاربران فضای مجازی طبق اصل۸۵ قانون"
 virgool_id: "t8fayumthvap"
-original_url: "https://virgool.io/@mrali/%D8%B1%D8%A7%D9%86%D8%AA-%DB%B1%DB%B0%DB%B0%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF%DB%8C-%D8%B7%D8%B1%D8%AD-%D8%B5%DB%8C%D8%A7%D9%86%D8%AA-t8fayumthvap"
+original_url: "https://virgool.ir/@mrali/%D8%B1%D8%A7%D9%86%D8%AA-%DB%B1%DB%B0%DB%B0%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF%DB%8C-%D8%B7%D8%B1%D8%AD-%D8%B5%DB%8C%D8%A7%D9%86%D8%AA-t8fayumthvap"
 draft: false
 categories: ["جامعه، فرهنگ و اندیشه", "سیاست و روابط بین‌الملل"]
 tags: ["فساد اقتصادی", "جامعه و فرهنگ", "بودجه و یارانه", "فناوری و اینترنت"]

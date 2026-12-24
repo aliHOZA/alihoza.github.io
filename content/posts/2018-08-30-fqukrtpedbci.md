@@ -3,7 +3,7 @@ title: "بحرانِ خطِ فارسی"
 date: "2018-08-30T00:07:23+03:30"
 summary: "خط فارسی پادکست جیگسا : در قسمت یک پادکست، موضوع ما «بحرانِ خطِ فارسی» است و می‌پرسیم که چرا این خط مشکل داره و چرا برخی پیشنهاد تغیرش رو دادند؟ ۱. در مورد این صحبت می‌کنیم که خط از کجا به وجود اومد و از یک خدای نامدار مصری می‌گیم؛ ۲. توضیح"
 virgool_id: "fqukrtpedbci"
-original_url: "https://virgool.io/@mrali/%D8%A8%D8%AD%D8%B1%D8%A7%D9%86%D9%90-%D8%AE%D8%B7%D9%90-%D9%81%D8%A7%D8%B1%D8%B3%DB%8C-fqukrtpedbci"
+original_url: "https://virgool.ir/@mrali/%D8%A8%D8%AD%D8%B1%D8%A7%D9%86%D9%90-%D8%AE%D8%B7%D9%90-%D9%81%D8%A7%D8%B1%D8%B3%DB%8C-fqukrtpedbci"
 draft: false
 categories: ["جامعه، فرهنگ و اندیشه"]
 tags: ["جامعه و فرهنگ"]
