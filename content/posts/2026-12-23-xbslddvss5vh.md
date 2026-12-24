@@ -4,7 +4,6 @@ date: "2026-12-23T19:00:00+03:30"
 summary: "نقد خبر کسب دو مدال طلای المپیاد جهانی کامپیوتر توسط یک کودک هفت‌ساله؛ بررسی ادعاهای مربوط به IOI، آمار شرکت‌کنندگان، سطح فنی مسابقه و رزومه‌سازی‌های اغراق‌آمیز."
 virgool_id: "xbslddvss5vh"
 original_url: "https://virgool.ir/@mrali/%D8%B3%D9%86%D8%AF%D8%B1%D9%85-%D9%86%D8%AE%D8%A8%D9%87-%D8%B3%D8%A7%D8%B2%DB%8C-%D8%B2%D8%B1%D8%AF-xbslddvss5vh"
-draft: true
 draft: false
 categories: ["جامعه، فرهنگ و اندیشه"]
 tags: ["رسانه و مطبوعات", "جامعه و فرهنگ"]
