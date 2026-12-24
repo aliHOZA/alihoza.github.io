@@ -11,7 +11,7 @@
 
 ## External image hosts
 
-- "files.virgool.io" — 62 image reference(s)
+- "files.virgool.ir" — 62 image reference(s)
 
 ## Posts with missing image sources
 
